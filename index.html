@@ -373,13 +373,13 @@ const APPS = [
   },
   {
     id:'tv', cat:'media', icon:'tv',
-    name:'简·TV播放器', tagline:'电视上的影视聚合播放器', version:'v1.0.44', size:'4.2 MB',
+    name:'简·视频播放器', tagline:'电视/手机上的影视播放器', version:'v1.0.47', size:'4.2 MB',
     platforms:['Android TV','遥控器适配'],
     desc:'内置 10 个逐条实测可用的采集源，开机静默拉在线清单，后续换源不必再发版；封面、剧集简介、翻页反馈按电视遥控器的习惯做。',
     feats:['内置合集优先、在线清单兜底：APK 内的源永远排最前，新源只追加不顶替','在线清单走 gh-proxy / ghfast / jsDelivr / raw 四条线路，全挂就用编译的那份','远程源需在设置页连点「当前版本」5 次才开启，与内置源互不影响','剧集页封面、标题两行、剧情简介（年份·地区·语言·评分 / 主演 / 展开全文）','封面内存 + 磁盘两层缓存，磁盘上限 300MB','上滑加载有反馈，到底了明说「共 N 部」，失败可就地重试'],
-    download:{label:'下载 APK', url:'https://github.com/jerryzwj/video-collector-tv/releases/download/tv-v1.0.44/video-collector-androidtv-v1.0.44.apk'},
-    repo:'https://github.com/jerryzwj/video-collector-tv', changelog:'https://github.com/jerryzwj/video-collector-tv/releases',
-    pkg:'versionCode 45'
+    download:{label:'下载 APK', url:'https://github.com/jerryzwj/video-player/releases/download/tv-v1.0.47/video-player-androidtv-v1.0.47.apk'},
+    repo:'https://github.com/jerryzwj/video-player', changelog:'https://github.com/jerryzwj/video-player/releases',
+    pkg:'versionCode 48'
   },
   {
     id:'notes', cat:'life', icon:'note',
@@ -468,7 +468,7 @@ const APPS = [
     id:'tvjson', cat:'media', icon:'rss',
     name:'简·采集源', tagline:'每天自动验证的影视采集源清单', version:'daily', size:'72 个源',
     platforms:['订阅地址','GitHub Actions'],
-    desc:'每天抓公开的影视采集接口目录，归一化去重、并发探测连通性后输出 caiji-tvbox 订阅清单，并生成健康报告。简·TV播放器直接吃这份清单。',
+    desc:'每天抓公开的影视采集接口目录，归一化去重、并发探测连通性后输出 caiji-tvbox 订阅清单，并生成健康报告。简·视频播放器直接吃这份清单。',
     feats:['三层去重：URL 归一化 → 片名前 60 个的内容指纹 → 失败历史（连续 3 天不通才剔除）','连通判定：HTTP 200 + 非拦截页 + 能解析出 ≥5 条记录','同一指纹下保留 https 优先、搜索可用、延迟更低的那个','同时输出 report.md 健康报告，每天自动跑','当前库内 99 个源，输出 72 个，今日连通 75'],
     download:{label:'订阅地址', url:'https://raw.githubusercontent.com/jerryzwj/tvjson/main/caiji-tvbox'},
     repo:'https://github.com/jerryzwj/tvjson',
@@ -488,7 +488,7 @@ const APPS = [
     name:'简·视频采集', tagline:'采集源管理 + 分类筛选 + 多选复制', version:'web', size:'单页',
     platforms:['Cloudflare Pages','Web'],
     desc:'跑在 Cloudflare Pages 上的采集配置工具：采集源统一放在 CF 环境变量里，页面负责分类筛选、搜索、多选与一键复制，推 Git 就自动部署。',
-    feats:['采集源由 Cloudflare 环境变量下发，不进仓库','分类筛选 + 关键词搜索','多选复制：勾几条源一次性带走','纯静态页面，Git 推送自动部署','给简·TV播放器与自建影视服务做源管理'],
+    feats:['采集源由 Cloudflare 环境变量下发，不进仓库','分类筛选 + 关键词搜索','多选复制：勾几条源一次性带走','纯静态页面，Git 推送自动部署','给简·视频播放器与自建影视服务做源管理'],
     private:true,
     note:'个人自用页面，未公开访问地址。'
   },
