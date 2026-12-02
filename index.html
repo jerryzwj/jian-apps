@@ -382,6 +382,16 @@ const APPS = [
     pkg:'versionCode 59'
   },
   {
+    id:'tvweb', cat:'media', icon:'video', latest:true,
+    name:'简·视频播放器 Web', tagline:'浏览器直接看片的影视聚合 Web 版', version:'v1.0.0', size:'纯静态 · 本地存储',
+    platforms:['Web','Cloudflare Pages','浏览器本地存储'],
+    desc:'简·视频播放器的 Web 版本，Vue 3 + Vite + TypeScript。采集源管理、分类浏览、关键词搜索、详情选集、hls.js 在线播放、收藏历史与下载队列全部在浏览器本地跑，不接数据库、不做云端同步。',
+    feats:['不内置任何影视源，源由你自行添加；连点设置 5 次可导入远程清单','分类浏览、海报网格分页；本地关键词归一化搜索','详情多线路选集、续播定位、hls.js 播放与自动连播','收藏 / 历史存浏览器本地；下载队列并发、取消与重试','IndexedDB 分层缓存列表与封面，持久化声明，可分项清除','同源 /proxy 反代绕过采集站 CORS 与防盗链'],
+    live:{label:'打开 Web 版', url:'https://jian-video-web.pages.dev'},
+    repo:'https://github.com/jerryzwj/video-player',
+    pkg:'Vue 3 · Vite · hls.js'
+  },
+  {
     id:'notes', cat:'life', icon:'note',
     name:'简·笔记本', tagline:'随手的个人笔记，网页与安卓共用一套数据', version:'v3.4', size:'1.5 MB',
     platforms:['Android','Web / PWA'],
